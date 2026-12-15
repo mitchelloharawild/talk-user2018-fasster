@@ -2,7 +2,13 @@
 title: "fasster::useR2018"
 subtitle: "forecasting multiple seasonality with state switching"
 author: "Mitchell O'Hara-Wild"
-date: '13/07/2018'
+date: 2018-07-13
+pagetitle: "Forecasting multiple seasonality with state switching"
+citation:
+  event-title: "useR! 2018"
+  event-place: "Brisbane, Australia"
+slides-hub:
+  slug: user2018
 output:
   xaringan::moon_reader:
     chakra: ./libs/remark-latest.min.js
